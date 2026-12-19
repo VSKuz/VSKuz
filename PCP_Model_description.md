@@ -1,0 +1,1 @@
+This is my Purchase-count-prediction-model. It's based on Customer Personality Analysis dataset, and predicts the number of purchases made, depending on income, number of family members, education, and the number of days since the customer's last purchase.
